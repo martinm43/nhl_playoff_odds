@@ -19,7 +19,7 @@ from nhl_database.nhl_data_models import database, Games
 base_url = "https://api-web.nhle.com/v1/schedule/" #Url changes as of Wed Nov 8 2023
 # API call variable
 
-start_date = datetime(2026,9,29) #date, used for observation
+start_date = datetime(2026,12,2) #date, used for observation
 end_date = datetime.today()-timedelta(days=1)
 loop_date = start_date
 
@@ -47,7 +47,7 @@ while loop_date < end_date:
     
     game_list = []
     for g in games:
-        #pprint(g)
+        pprint(g)
         if "score" in g["homeTeam"]: #if game was played
             game_dict = {}
 
